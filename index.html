@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        .first {
+            display: flex;
+            height: 50vh;
+        }
+
+        .text {
+            width: 20%;
+            margin-left: 230px;
+
+        }
+
+        .text button {
+            background-color: rgba(200, 161, 33, 0.878);
+            padding: 10px 30px;
+            border: none;
+            border-radius: 50px;
+            color: white;
+
+        }
+              
+        .img {
+            width: 60%;
+            justify-content: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .img .i1 {
+            position: absolute;
+            top: 10px;
+            right: 240px;
+            z-index: 2;
+            border-radius: 50%;
+            width: 250px;
+            height: 250px;
+
+        }
+
+        .img .i2 {
+            position: absolute;
+            z-index: 3;
+            top: 120px;
+            right: 120px;
+            border-radius: 50%;
+
+        }
+
+        .last {
+            display: flex;
+            justify-content: space-around;
+            gap: 30px;
+            background-color: rgba(93, 82, 45);
+            height: 50vh;
+            /* margin-left: 90px; */
+
+        }
+
+        .last img {
+            height: 200px;
+            width: 190px;
+            border-radius: 10px;
+
+
+        }
+
+        .last img {
+            margin-top: 100px;
+        }
+
+        .image {
+            text-align: center;
+
+        }
+
+        .main {
+            position: relative;
+        }
+
+        .don {
+            position: absolute;
+            display: flex;
+            justify-content: space-around;
+            text-align: center;
+            background-color: rgb(203, 170, 72);
+            width: 50%;
+            top: 300px;
+            left: 400px;
+            border-radius: 100px;
+        }
+
+        .dd {
+            width: 33.33%;
+
+        }
+        @media (max-width: 1024px) {
+    .first {
+        flex-direction: column;
+        align-items: center;
+        height: auto;
+    }
+
+    .text {
+        margin-left: 0;
+        width: 90%;
+        text-align: center;
+    }
+
+    .img {
+        width: 90%;
+        height: 300px;
+    }
+
+    .img .i1, .img .i2 {
+        width: 150px;
+        height: 150px;
+    }
+
+    .img .i1 {
+        right: 25%;
+    }
+
+    .img .i2 {
+        right: 5%;
+        top: 130px;
+    }
+
+    .don {
+        flex-direction: column;
+        width: 90%;
+        left: 5%;
+        top: auto;
+        position: static;
+        margin: 30px auto;
+        padding: 20px;
+    }
+
+    .dd {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    .last {
+        flex-wrap: wrap;
+        gap: 20px;
+        height: auto;
+    }
+
+    .last .image {
+        flex: 1 1 40%;
+    }
+
+    .last img {
+        margin-top: 30px;
+    }
+}
+
+@media (max-width: 600px) {
+    .img {
+        height: 250px;
+    }
+
+    .img .i1, .img .i2 {
+        width: 120px;
+        height: 120px;
+    }
+
+    .text h1 {
+        font-size: 1.5rem;
+    }
+
+    .text p {
+        font-size: 0.9rem;
+    }
+
+    .text button {
+        padding: 8px 24px;
+        font-size: 0.9rem;
+    }
+}
+
+    </style>
+</head>
+
+<body>
+    <div class="main">
+        <div class="first">
+            <div class="text">
+                <h1>your cofee </h1>
+                <h1>your vibe </h1>
+                <h1>your energy</h1>
+                <p>Lorem earum laboriosam, exercitationem repudiandae ratione maiores officiis dicta dolores. Assumenda
+                    quos ducimus non sit?</p>
+                <button>Explore</button>
+            </div>
+            <div class="img">
+                <img src="chai.jpg" alt="chai" class="i1">
+                <img src="cof.jpg" alt="cofee" class="i2">
+
+
+
+            </div>
+
+        </div>
+        <div class="last">
+            <div class="image">
+                <img src="w4.jpg" alt="">
+
+                <p>bcdekhdjbxddddddddddd</p>
+            </div>
+            <div class="image">
+                <img src="w2.jpg" alt="">
+                <p>bcdekhdjbxddddddddddd</p>
+            </div>
+            <div class="image">
+
+                <img src="w3.jpg" alt="">
+                <p>bcdekhdjbxddddddddddd</p>
+            </div>
+            <div class="image">
+
+                <img src="w2.jpg" alt="">
+                <p>bcdekhdjbxddddddddddd</p>
+            </div>
+
+            <!-- <div class="image">
+                <img src="w2.jpg" alt="">
+
+                <p>bcdekhdjbxddddddddddd</p>
+            </div> -->
+
+
+
+
+
+
+        </div>
+    </div>
+    <div class="don">
+        <div class="dd">
+            <i class="fa-solid fa-mug-hot"></i>
+            <h3>190+</h3>
+            <p>Lorem ipsum dolor sit
+                consectetur adipisicing elit.</p>
+        </div>
+        <div class="dd">
+            <i class="fa-solid fa-mug-hot"></i>
+            <h3>123K</h3>
+            <p>Lorem ipsum dolor sit
+                consectetur adipisicing elit.</p>
+        </div>
+        <div class="dd">
+            <i class="fa-solid fa-mug-hot"></i>
+            <h3>58</h3>
+            <p>Lorem ipsum dolor sit <br>
+                consectetur adipisicing elit.</p>
+        </div>
+    </div>
+
+</body>
+
+</html>
